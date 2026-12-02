@@ -1,6 +1,6 @@
 cask "batuta" do
-  version "0.2.2"
-  sha256 "54582ac122ba15c01e10bf1ff46cd00ec59820fb27b4f3125f1df989f7a116e9"
+  version "0.2.3"
+  sha256 "dff8bebb8ad840730ad602eb603721e4a985ceb3c07618b81a77cd4b573026d6"
 
   url "https://github.com/pablopunk/batuta/releases/download/v#{version}/Batuta.zip"
   name "Batuta"
