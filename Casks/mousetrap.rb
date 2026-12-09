@@ -1,6 +1,6 @@
 cask "mousetrap" do
-  version "0.6.0"
-  sha256 "530c22cbde70d0e9b6816383a961aaa9585340095cafd8f4ba3ba02885012460"
+  version "0.6.1"
+  sha256 "7fc1c06af04b0bdbdc2cc736969b82ae80da632cc00ba3e3be882b28bb3e1455"
 
   url "https://github.com/pablopunk/mousetrap/releases/download/v#{version}/Mousetrap.zip"
   name "Mousetrap"
